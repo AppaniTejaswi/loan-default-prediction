@@ -25,4 +25,10 @@ To identify key factors influencing loan defaults and build a predictive model t
 ## Dataset
 - 255,347 loan records
 - 18 features including Age, Income, Credit Score, Loan Amount, Interest Rate, Employment Type, Education, and Loan Purpose.
-  
+
+  ## Model File
+
+The trained Random Forest model file is not included due to GitHub file size limitations. The model can be recreated by running:
+
+```python
+python loan_default_prediction.py
